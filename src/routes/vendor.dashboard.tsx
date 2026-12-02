@@ -286,7 +286,7 @@ function ProductEditor({
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
-  product?: Product;
+  product: Product | undefined;
   vendorId: string;
   onSave: (product: Product) => void;
 }) {
