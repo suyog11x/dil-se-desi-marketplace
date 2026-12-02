@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+
+- Keep marketplace state behind browser-persisted data helpers until a backend is connected, so customer and vendor flows remain functional without cloud services.
